@@ -164,3 +164,8 @@ Logon Type 3 (network) and the NTLM authentication package are consistent with a
 - Build a Splunk alert that fires on a threshold of failed logons from one source
 - Detect a 4625-then-4624 pattern (failed attempts followed by a success) from the same source
 - Use Atomic Red Team to simulate additional attack techniques and map them to MITRE ATT&CK
+
+- ## See also
+
+- [Active Directory Home Lab](https://github.com/AokiHasRoot/active-directory-home-lab): the identity side of my lab, covering users, groups, least-privilege file shares, Group Policy, and help desk workflows with PowerShell.
+- [Pi-hole DNS Filtering on Proxmox](https://github.com/AokiHasRoot/Pi-hole-DNS-Filtering-on-Proxmox)
