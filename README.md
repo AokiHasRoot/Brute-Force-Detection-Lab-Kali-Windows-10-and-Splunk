@@ -19,7 +19,7 @@ A home lab that simulates RDP brute force attacks against a domain-joined Window
 
 ## Architecture
 
-The Windows 10 client is joined to the `Eli.dsi` Active Directory domain, so it authenticates against the domain controller (192.168.10.7) like a typical corporate workstation. Both the domain controller and the Windows 10 client run the **Splunk Universal Forwarder** and **Sysmon**, forwarding logs to the Splunk server over **port 9997**.
+The Windows 10 client is joined to the `Elidsi.local` Active Directory domain, so it authenticates against the domain controller (192.168.10.7) like a typical corporate workstation. Both the domain controller and the Windows 10 client run the **Splunk Universal Forwarder** and **Sysmon**, forwarding logs to the Splunk server over **port 9997**.
 
 On the Windows 10 client, the forwarder is configured to collect:
 
