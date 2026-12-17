@@ -168,4 +168,4 @@ Logon Type 3 (network) and the NTLM authentication package are consistent with a
 - ## See also
 
 - [Active Directory Home Lab](https://github.com/AokiHasRoot/active-directory-home-lab): the identity side of my lab, covering users, groups, least-privilege file shares, Group Policy, and help desk workflows with PowerShell.
-- [Pi-hole DNS Filtering on Proxmox](https://github.com/AokiHasRoot/Pi-hole-DNS-Filtering-on-Proxmox)
+- [ad-jml-automation](https://github.com/AokiHasRoot/ad-jml-automation) — PowerShell automation of the Joiner/Mover/Leaver lifecycle in this domain
