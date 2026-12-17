@@ -14,7 +14,7 @@ A home lab that simulates RDP brute force attacks against a domain-joined Window
 | Windows 10 | 192.168.10.40 | Domain-joined client (`Bob-Win.Elidsi.local`); Splunk Universal Forwarder and Sysmon installed |
 | Kali Linux | 192.168.10.250 | Attacker machine |
 
-- **Domain:** Eli.dsi
+- **Domain:** Elidsi.local (NetBIOS: ELIDSI)
 - **Network:** 192.168.10.0/24, connected through a virtual switch with a gateway to the internet
 
 ## Architecture
