@@ -2,6 +2,10 @@
 
 A home lab that simulates RDP brute force attacks against a domain-joined Windows client and detects them in Splunk using Windows Security event logs.
 
+I built this lab to learn both sides of security. how real attacks are carried out and how they're detected. I ran Hydra and Crowbar from a Kali machine and configured Sysmon on the domain-joined Windows 11 client and the domain controller to forward event logs to my Splunk server.
+
+It didn't turn out how I expected. Both tools gave me false positives, reporting "success" for every password in the list. The only reliable evidence of the attack was on the Splunk server, in the failed logon events (4625) the client generated.
+
 <img width="872" height="817" alt="NetworkDiagram" src="https://github.com/user-attachments/assets/838e1df2-90c2-4d13-a824-728d0a1b0778" />
 
 
